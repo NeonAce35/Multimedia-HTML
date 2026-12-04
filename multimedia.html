@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="logo.jpeg" type="image/jpeg">
+    <title>Multimedia Task</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            align-items: baseline;
+        }
+        #img {
+            margin-left: 60px;
+        }
+    </style>
+</head>
+<body>
+    <figure>
+        <img id="img" src="images/headphone.jfif" alt="A black headphone" width="200" height="200" loading="lazy">
+        <figcaption>Figure 1: A Black Sonic Pro Headphone for Sale at an Online Auction</figcaption>
+    </figure>
+    <figure>
+        <img src="images/mountain.png" alt="An animated mountain" width="300" height="200" loading="lazy">
+        <figcaption>Figure 2: A beautifully animated mountain</figcaption>
+    </figure>
+    <figure>
+        <img src="images/Jollof rice.jfif" alt="A delicious meal of jollof rice" width="300" height="200" loading="lazy">
+        <figcaption>Figure 3: A delicious meal of jollof rice</figcaption>
+    </figure>
+    <figure>
+    <audio controls muted preload="auto" loop>
+        <source src="By you.mp3" type="audio/mpeg">
+        <source src="By you.ogg" type="audio/ogg">
+        <p>Your browser cannot play this audio
+            <a href="By you.mp3">Download Instead</a>
+        </p>
+    </audio>
+    <figcaption>Audio 1: By You by Simi</figcaption>
+    </figure>
+    <figure class="right">
+    <video controls width="300" height="300" loop muted poster="images/thumbnail.png" preload="auto">
+        <source src="html lesson.mp4" type="video/mp4">
+        <source src="html lesson.webm" type="video.webm">
+        Your browser does not support HTML video.
+    </video>
+    <figcaption>Video 1: Introduction to HTML by Mrs Light</figcaption>
+    </figure>
+</body>
+</html>
